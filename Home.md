@@ -1,11 +1,11 @@
-Welcome to the PhotoSelecter wiki!
-大家好，第一次使用，请见谅。
-鄙人手拙，收录的第一个自己的使用过还算不错的东西，类似微信选择照片。
-由于不会录制视频，所以没有动态图，不要吐槽，后面会补上的。
-使用方法很简单：
-1.在你的module的build.gradle中添加下面这句代码：
-`compile 'com.superbro:photoselecter:1.0.1'`
-2.在你的manifests文件中添加下面两个activity：
+Welcome to the PhotoSelecter wiki!\n
+大家好，第一次使用，请见谅。\n
+鄙人手拙，收录的第一个自己的使用过还算不错的东西，类似微信选择照片。\n
+由于不会录制视频，所以没有动态图，不要吐槽，后面会补上的。\n
+使用方法很简单：\n
+1.在你的module的build.gradle中添加下面这句代码：\n
+`compile 'com.superbro:photoselecter:1.0.1'`\n
+2.在你的manifests文件中添加下面两个activity：\n
 ` <activity
             android:name="utils.PhotoPickerActivity"
             android:configChanges="orientation|screenSize"
@@ -13,10 +13,10 @@ Welcome to the PhotoSelecter wiki!
    <activity
             android:name="utils.PhotoPreviewActivity"
             android:theme="@style/PhotoPickerTheme"/>`
-3.然后添加相机和访问文件的权限：
+3.然后添加相机和访问文件的权限：\n
 `<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
  <uses-permission android:name="android.permission.CAMERA"/>`
-4.在你的activity或者fragment里面调用：
+4.在你的activity或者fragment里面调用：\n
 `mRcyGridview.setOnItemClickListener(new AdapterView.OnItemClickListener() {
             @Override
             public void onItemClick(AdapterView<?> parent, View view, int position, long id) {
